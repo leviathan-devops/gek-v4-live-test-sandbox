@@ -1,0 +1,14 @@
+{
+  "$schema": "gek-sealed-invariants-v4",
+  "invariants": [
+    {
+      "id": "GEK-RULING-1",
+      "summary": "Zero log-and-allow or continue-on-error fallback; server gates fail closed."
+    },
+    {
+      "id": "GEK-RULING-9",
+      "summary": "Policy and invariants load strictly from origin/main base commit."
+    }
+  ],
+  "repo": "leviathan-devops/gek-v4-live-test-sandbox"
+}

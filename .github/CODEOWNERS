@@ -1,0 +1,5 @@
+# GEK V4 governance lock — changes require P5 CODEOWNERS approval
+/.gek/ @leviathan-devops
+/.github/ @leviathan-devops
+/THREAT-MODEL.md @leviathan-devops
+/BRIDGE_GUARDIAN_CHARTER.md @leviathan-devops

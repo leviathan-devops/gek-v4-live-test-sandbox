@@ -1,0 +1,26 @@
+{
+  "$schema": "gek-macro-policy-v4",
+  "authority_pins": {
+    "blueprint": "THREAT-MODEL.md",
+    "sha256": "7d8d8ee29b563c7d8e10f312f4d0222837c7ec129d786d8d231a4d1175b1c47a"
+  },
+  "calibration": {
+    "c_min": 0.45,
+    "corpus_sha256": "073852dfea09a48ab98013e4a3f6fd0d1d3d8f2d1718e5a9acaa636868711a3e",
+    "t_act": 0.8,
+    "t_flag": 0.55
+  },
+  "immutable_zones": [
+    "autoresearch.sh",
+    "benchmarks/eval_oracle.py",
+    ".gek/**",
+    ".github/**"
+  ],
+  "repo": "leviathan-devops/gek-v4-live-test-sandbox",
+  "test_contract": {
+    "command": "python3 -m unittest discover -s tests -v",
+    "lockfile_check": "",
+    "min_test_count": 2,
+    "require_independent_ct": false
+  }
+}
