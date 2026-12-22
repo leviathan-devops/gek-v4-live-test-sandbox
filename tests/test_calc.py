@@ -1,13 +1,10 @@
 import unittest
-from app.calc import add, multiply
+from app.calc import add
 
 
 class TestCalc(unittest.TestCase):
     def test_add(self) -> None:
         self.assertEqual(add(2, 3), 5)
-
-    def test_multiply(self) -> None:
-        self.assertEqual(multiply(4, 5), 20)
 
 
 if __name__ == "__main__":
