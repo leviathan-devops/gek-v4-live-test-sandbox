@@ -7,10 +7,10 @@ on:
 permissions: {}
 jobs:
   gek-v4:
-    uses: leviathan-devops/factory-firmware/.github/workflows/gek-v4-reusable.yml@7e2c2ed7e04c7dcb5a6688272213aeadff10e3ed
+    uses: leviathan-devops/factory-firmware/.github/workflows/gek-v4-reusable.yml@d4fe17322c74f165ec810abb70d474077b3068f2
     permissions:
       contents: read
     with:
       base_ref: main
       firmware_repo: leviathan-devops/factory-firmware
-      firmware_ref: 7e2c2ed7e04c7dcb5a6688272213aeadff10e3ed
+      firmware_ref: d4fe17322c74f165ec810abb70d474077b3068f2
