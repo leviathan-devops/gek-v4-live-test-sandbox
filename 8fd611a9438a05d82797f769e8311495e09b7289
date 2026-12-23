@@ -1,0 +1,1 @@
+{"$schema": "jesl-git-note-v1", "decision_id": null, "file": "gek_macro_judge.py", "gap_fingerprint": "sha256:ed6fd6c7601cae695e852702550e010f8db5cfcb1365e7f92a0e588bb7a0d9da", "gek_version": "4.0.0", "line": 1, "remedy": "Check GEMINI_API_KEY / OIDC claims and retry PR gate.", "round": 1, "route_target": "worker-kickback", "token": "GEK_JUDGE_UNAVAILABLE", "verdict": "REJECT"}

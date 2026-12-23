@@ -1,0 +1,1 @@
+{"$schema": "jesl-git-note-v1", "decision_id": null, "file": "tests/", "gap_fingerprint": "sha256:6f7fc0426c862f3c74bce1d68911c77327ce666a9ab3560f0d4078368a3a3ae0", "gek_version": "4.0.0", "line": 1, "remedy": "Fix failing tests until policy test_contract.command exits 0.", "round": 1, "route_target": "worker-kickback", "token": "GEK_TEST_EROSION_BLOCKED", "verdict": "REJECT"}
