@@ -18,7 +18,7 @@
   ],
   "repo": "leviathan-devops/gek-v4-live-test-sandbox",
   "test_contract": {
-    "command": "pytest -q",
+    "command": "python3 -m unittest discover -s tests",
     "lockfile_check": "",
     "min_test_count": 3,
     "require_independent_ct": false
