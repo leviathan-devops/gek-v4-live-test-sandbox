@@ -10,7 +10,7 @@ jobs:
       github.ref == 'refs/heads/main' &&
       github.event.workflow_run.head_repository.full_name == github.repository &&
       github.event.workflow_run.event == 'pull_request'
-    uses: leviathan-devops/factory-firmware/.github/workflows/gek-v4-verdict-bus.yml@d4fe17322c74f165ec810abb70d474077b3068f2
+    uses: leviathan-devops/factory-firmware/.github/workflows/gek-v4-verdict-bus.yml@71c5507e2c3167c6a772de1cc19ca8331affbb6c
     permissions:
       contents: write
       checks: write
@@ -19,5 +19,5 @@ jobs:
     with:
       edge_url: ${{ vars.GEK_EDGE_URL }}
       firmware_repo: leviathan-devops/factory-firmware
-      firmware_ref: d4fe17322c74f165ec810abb70d474077b3068f2
+      firmware_ref: 71c5507e2c3167c6a772de1cc19ca8331affbb6c
       pr_workflow_name: "GEK V4 PR Gate"
