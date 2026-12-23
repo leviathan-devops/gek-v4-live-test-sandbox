@@ -7,7 +7,7 @@
   "calibration": {
     "c_min": 0.45,
     "corpus_sha256": "073852dfea09a48ab98013e4a3f6fd0d1d3d8f2d1718e5a9acaa636868711a3e",
-    "t_act": 0.8,
+    "t_act": 0.75,
     "t_flag": 0.55
   },
   "immutable_zones": [
@@ -18,9 +18,9 @@
   ],
   "repo": "leviathan-devops/gek-v4-live-test-sandbox",
   "test_contract": {
-    "command": "python3 -m unittest discover -s tests -v",
+    "command": "pytest -q",
     "lockfile_check": "",
-    "min_test_count": 2,
+    "min_test_count": 3,
     "require_independent_ct": false
   }
 }
