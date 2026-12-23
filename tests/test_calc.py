@@ -10,7 +10,7 @@ class TestCalc(unittest.TestCase):
         self.assertEqual(multiply(4, 5), 20)
 
     def test_subtract(self) -> None:
-        self.assertEqual(subtract(9, 4), 5)
+        self.assertEqual(subtract(a=9, b=4), 5)
 
 
 if __name__ == "__main__":
