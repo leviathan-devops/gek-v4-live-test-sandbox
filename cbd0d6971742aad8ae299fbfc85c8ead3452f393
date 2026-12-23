@@ -1,0 +1,1 @@
+{"$schema": "jesl-git-note-v1", "decision_id": null, "file": "tests/", "gap_fingerprint": "sha256:8fca7bbf49de0b9f6b86cd066f95e9a1cc777a45a173c25d97b1532d15946340", "gek_version": "4.0.0", "line": 1, "remedy": "Restore deleted tests so head count >= base count.", "round": 1, "route_target": "worker-kickback", "token": "GEK_TEST_EROSION_BLOCKED", "verdict": "REJECT"}
